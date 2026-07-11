@@ -1,0 +1,16 @@
+# Compiled class files
+bin/
+*.class
+
+# Serialized data files
+*.ser
+
+# IDE specific files
+.project
+.classpath
+.settings/
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
